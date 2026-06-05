@@ -1,0 +1,376 @@
+html,
+body,
+#root {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    background: linear-gradient(45deg, #b5a6c3, #a472ca);
+    padding: 0;
+}
+
+h1 {
+    color: #333;
+    text-align: center;
+    margin-top: 50px;
+    font-family: 'Margarine', cursive;
+}
+
+h2 {
+    color: #333;
+    margin-top: 30px;
+    font-family: 'Rubik', sans-serif;
+}
+
+p {
+    color: #555;
+    text-align: center;
+    font-size: 18px;
+    margin-top: 20px;
+    font-family: 'Rubik', sans-serif;
+}
+
+.sidebar ul {
+    list-style-type: none;
+    padding: 0;
+    font-family: 'Rubik', sans-serif;
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+    flex-grow: 0.5;
+}
+
+.sidebar {
+    width: 200px;
+    height: 100vh;
+    background-color: #ffffff33;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    position: fixed;
+    top: 0;
+    left: 0;
+    flex-direction: column;
+    display: flex;
+}
+
+.sidebar .profile {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.sidebar .profile img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.sidebar a {
+    color: #333;
+    text-decoration: none;
+    display: block;
+    padding: 10px 0;
+}
+
+.main-content {
+    margin-left: 240px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.sidebar .logout {
+    margin-top: auto;
+    color: #e74c3c;
+    font-weight: bold;
+    font-family: 'Rubik', sans-serif;
+    margin-bottom: 20px;
+}
+
+.sidebar .profile {
+    margin-bottom: 20px;
+    color: #333;
+    font-weight: bold;
+    font-family: 'Rubik', sans-serif;
+    flex-direction: column;
+    text-align: bottom;
+}
+
+.footer {
+    background-color: #ffffff33;
+    padding: 10px 0;
+    text-align: center;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1);
+    width: calc(100% - 240px);
+}
+
+.footer-login {
+    background-color: #ffffff33;
+    padding: 10px 0;
+    text-align: center;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 40px 10px 20px;
+    background-color: #ffffff33;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    position: fixed;
+    top: 0;
+    left: 0;
+    margin-left: 240px;
+    width: calc(100% - 240px);
+    height: 50px;
+}
+
+.navbar a {
+    color: #333;
+    text-decoration: none;
+    margin-right: 20px;
+    font-family: 'Rubik', sans-serif;
+    padding: 5px 10px;
+}
+
+.navbar .logo h1 {
+    margin: 0;
+    font-family: 'Rubik', sans-serif;
+    color: #333;
+}
+
+.logincontainer {
+    border: 1px solid #ccc;
+    padding: 20px;
+    border-radius: 5px;
+    background-color: #ffffff3c;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 50vh;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+input {
+    width: 95%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: 'Rubik', sans-serif;
+
+}
+
+button {
+    width: 99%;
+    padding: 10px;
+    background-color: #994caf;
+    color: rgb(255, 255, 255);
+    border: 1px solid #994caf;
+    border-radius: 5px;
+    font-family: 'Rubik', sans-serif;
+    cursor: pointer;
+}
+
+.dob-g {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+}
+
+.field:first-child {
+    width: 78%;
+}
+
+.field:last-child {
+    width: 22%;
+}
+
+.field label {
+    margin-bottom: 5px;
+}
+
+.field #birthdate,
+.field #gender {
+    width: 95%;
+}
+.dob-g #gender {
+    font-family: 'Rubik', sans-serif;
+    padding: 10px;
+    border-radius: 5px;
+    height: 40px;
+    margin-top: 10px;
+    border: 1px solid #ccc;
+    display: block;
+}
+
+label {
+    font-family: 'Rubik', sans-serif;
+}
+
+.form-group {
+    margin-bottom: 10px;
+}
+
+.ec {
+    display: flex;
+    margin-top: 10px;
+    gap: 20px;
+}
+
+.email-contact {
+    display: flex;
+    flex-direction: column;
+}
+
+.email-contact:first-child {
+    width: 50%;
+}
+
+.email-contact:last-child {
+    width: 50%;
+}
+
+.email-contact label {
+    margin-bottom: 5px;
+}
+
+.email-contact #email,
+.email-contact #contactnumber {
+    width: 95%;
+}
+
+.create-task-container {
+    background-color: #ffffff3c;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 50vh;
+    margin: auto;
+    margin-top: 100px;
+}
+
+textarea {
+    width: 95%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: 'Rubik', sans-serif;
+}
+
+select {
+    width: 95%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: 'Rubik', sans-serif;
+}
+
+.tasks-card {
+    display: flex;
+    gap: 20px;
+    margin-top: 30px;
+    border: 1px solid #ccc;
+    padding: 20px;
+    background-color: #ffffff3c;
+    border-radius: 5px;
+}
+
+table {
+    width: 70%;
+    margin-top: 20px;
+    font-family: 'Rubik', sans-serif;
+    border: 1px solid #ccc;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+thead {
+    background-color: #994caf;
+    color: #fff;
+}
+
+tbody {
+    background-color: #ffffff3c;
+}
+
+.task-details {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border: 1px solid #ccc;
+    padding: 20px;
+    width: 50vh;
+    background-color: #ffffff3c;
+    border-radius: 5px;
+}
+
+.btn-link {
+    width: 99%;
+    padding: 10px;
+    background-color: #994caf;
+    color: rgb(255, 255, 255);
+    border: 1px solid #994caf;
+    border-radius: 5px;
+    font-family: 'Rubik', sans-serif;
+    cursor: pointer;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+.profile-picture {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+    margin-top: 20px;
+}
+
+.edit-profile-btn {
+    width: 99%;
+    padding: 10px;
+    background-color: #994caf;
+    color: rgb(255, 255, 255);
+    border: 1px solid #994caf;
+    border-radius: 5px;
+    font-family: 'Rubik', sans-serif;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+td {
+    padding: 10px 0;
+    margin: 10px 0;
+}
+
+td.edit-profile-cell {
+    padding: 15px 0;
+}
+
+input[type="file"] {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: 'Rubik', sans-serif;
+    background-color: #ffffff;
+}
